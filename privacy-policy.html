@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Mixpost</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+    line-height: 1.7;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .updated { color: #666; font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 19px; margin-top: 40px; margin-bottom: 12px; border-bottom: 1px solid #e5e5e5; padding-bottom: 8px; }
+  p, li { font-size: 15.5px; }
+  ul { padding-left: 22px; }
+  a { color: #1857b8; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #e5e5e5; vertical-align: top; }
+  th { background: #f7f7f7; }
+  .placeholder { background: #fff3cd; padding: 1px 4px; border-radius: 3px; }
+  .contact-box { background: #f7f7f7; border-radius: 8px; padding: 20px 24px; margin-top: 12px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: August 9, 2026</p>
+
+<p>
+  This Privacy Policy explains how <strong>Mixpost</strong>
+  (the "App") collects, uses, stores, and protects information when you connect your Facebook Page
+  and/or Instagram account to it. The App is operated by me personally:
+</p>
+
+<div class="contact-box">
+  <p style="margin:0;">
+    <strong>Nguezet Kenfack Jordan Junior</strong><br>
+    Douala, Cameroon<br>
+    Email: <a href="mailto:kenfackjordanjunior@gmail.com">kenfackjordanjunior@gmail.com</a>
+  </p>
+</div>
+
+<p>
+  I built and run this App as an independent, self-hosted tool (not a KrestDev or Krestholding product).
+  If you have any questions about this policy or how your data is handled, reach out using the contact
+  details above.
+</p>
+
+<h2>1. What the App does</h2>
+<p>
+  Mixpost is a self-hosted social media management tool that lets me
+  (and anyone I explicitly grant access to) schedule and publish content to connected Facebook Pages and
+  Instagram Business/Creator accounts, using the official Meta Graph API. It runs on infrastructure I
+  personally manage — it is not a public SaaS product, and it does not sell, rent, or share your data with
+  advertisers or data brokers.
+</p>
+
+<h2>2. Data I collect via Facebook &amp; Instagram</h2>
+<p>When you connect a Facebook Page or Instagram account, the App requests only the permissions needed to publish and manage content on your behalf:</p>
+<table>
+  <tr><th>Permission</th><th>What it's used for</th></tr>
+  <tr><td><code>pages_show_list</code></td><td>List the Pages you manage, so you can select which one(s) to connect</td></tr>
+  <tr><td><code>pages_manage_posts</code></td><td>Publish, edit, and delete posts on the connected Page(s)</td></tr>
+  <tr><td><code>pages_read_engagement</code>, <code>pages_manage_engagement</code></td><td>Read and manage comments/reactions on published posts</td></tr>
+  <tr><td><code>pages_read_user_content</code></td><td>Read content on the Page needed for scheduling and moderation</td></tr>
+  <tr><td><code>read_insights</code></td><td>Show post performance metrics (reach, engagement) inside the App</td></tr>
+  <tr><td><code>instagram_basic</code></td><td>Read basic Instagram account info (username, profile picture, ID)</td></tr>
+  <tr><td><code>instagram_content_publish</code></td><td>Publish photos/videos to the connected Instagram account</td></tr>
+  <tr><td><code>instagram_manage_comments</code>, <code>instagram_manage_insights</code></td><td>Manage comments and view performance metrics on Instagram posts</td></tr>
+</table>
+<p>
+  I do not request or use any permission beyond what's listed above and declared in the app's Meta App
+  Review submission.
+</p>
+
+<h2>3. Other data I collect</h2>
+<ul>
+  <li><strong>Account credentials:</strong> OAuth access tokens issued by Meta, stored encrypted, used solely to make API calls on your behalf.</li>
+  <li><strong>Content you create in the App:</strong> post drafts, captions, hashtags, scheduled times, and uploaded media.</li>
+  <li><strong>Basic technical logs:</strong> timestamps and status of publishing actions, used only for debugging and troubleshooting failed posts.</li>
+</ul>
+<p>The App does not collect analytics on your browsing behavior, does not use advertising trackers, and does not sell any data to third parties.</p>
+
+<h2>4. How data is stored</h2>
+<p>
+  All data is stored on infrastructure I personally control — a self-hosted server (Hostinger VPS,
+  managed via Dokploy) located and administered by me. Access tokens and credentials are stored encrypted.
+  No third-party analytics, advertising, or data-broker services have access to this data.
+</p>
+
+<h2>5. Who I share data with</h2>
+<p>Data is shared only with:</p>
+<ul>
+  <li><strong>Meta (Facebook/Instagram)</strong> — because publishing content requires calling their Graph API directly with your authorized token.</li>
+  <li><strong>No one else.</strong> I do not sell, rent, or share your data with advertisers, data brokers, or any other third party.</li>
+</ul>
+
+<h2>6. Data retention</h2>
+<p>
+  I retain connected-account tokens and scheduled/published post data for as long as your account stays
+  connected to the App. If you disconnect your account or request deletion (see below), associated data is
+  deleted within 30 days, except where retaining minimal
+  records is required for legal or security purposes.
+</p>
+
+<h2>7. How to delete your data</h2>
+<p>You can remove your data from the App at any time by either of the following methods:</p>
+<ul>
+  <li>
+    <strong>Revoke access from Facebook:</strong> go to your
+    <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener">Facebook Business Integrations settings</a>
+    (or Instagram account settings) and remove Mixpost. This immediately
+    revokes the App's ability to access or publish to your account.
+  </li>
+  <li>
+    <strong>Request full data deletion:</strong> email
+    <a href="mailto:kenfackjordanjunior@gmail.com">kenfackjordanjunior@gmail.com</a> with the subject line "Data deletion request" and
+    the Page/Instagram account name. I will delete all associated data within
+    30 days and confirm by email.
+  </li>
+</ul>
+
+<h2>8. Security</h2>
+<p>
+  I take reasonable technical measures to protect your data, including encrypted storage of access tokens,
+  HTTPS-only access to the App, and restricted server access. However, no system is 100% secure, and I
+  cannot guarantee absolute security of data transmitted to or stored by the App.
+</p>
+
+<h2>9. Children's privacy</h2>
+<p>
+  This App is not directed at children and is not knowingly used to process data belonging to anyone under
+  the age required by Meta's platform policies to hold a Facebook or Instagram account.
+</p>
+
+<h2>10. Changes to this policy</h2>
+<p>
+  I may update this Privacy Policy from time to time. Material changes will be reflected by updating the
+  "Last updated" date above. Continued use of the App after changes take effect constitutes acceptance of
+  the revised policy.
+</p>
+
+<h2>11. Contact</h2>
+<div class="contact-box">
+  <p style="margin:0;">
+    Nguezet Kenfack Jordan Junior<br>
+    Douala, Cameroon<br>
+    Email: <a href="mailto:kenfackjordanjunior@gmail.com">kenfackjordanjunior@gmail.com</a><br>
+    Website: <a href="https://mixpostfree.krestdev.com/mixpost">https://mixpostfree.krestdev.com/mixpost</a>
+  </p>
+</div>
+
+</body>
+</html>
